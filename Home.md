@@ -152,48 +152,75 @@
 ### 3.8 Интерфейсы
 
 Окно авторизации
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/2f416c53-5cfa-43e6-b00a-1a6d8c8b4418" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/2f416c53-5cfa-43e6-b00a-1a6d8c8b4418" />
+
 
 Окно регистрации
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/f1ba5677-f660-490c-828d-20bbddac4d4f" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/f1ba5677-f660-490c-828d-20bbddac4d4f" />
+
 
 Главное окно
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/673d8ea2-8c1d-49d8-ac86-7f1fcc97c42a" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/673d8ea2-8c1d-49d8-ac86-7f1fcc97c42a" />
+
 
 Главное окно (категории)
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/73521e53-d3a6-44fb-b86a-95e010555981" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/73521e53-d3a6-44fb-b86a-95e010555981" />
+
 
 Окно категории
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/43a77dcb-8c71-4bc5-b3d3-e574fab8409a" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/43a77dcb-8c71-4bc5-b3d3-e574fab8409a" />
+
 
 Окно подкатегории
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/3efd6fe3-cd2f-4b6b-bfa4-818bf55e3211" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/3efd6fe3-cd2f-4b6b-bfa4-818bf55e3211" />
+
 
 Главное окно (подборки)
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/64ef1708-8146-49b5-9d33-5d8145eef39f" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/64ef1708-8146-49b5-9d33-5d8145eef39f" />
+
 
 Окно подборки
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/563ce1dc-a368-4ce2-b26d-10dc5aa97ee7" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/563ce1dc-a368-4ce2-b26d-10dc5aa97ee7" />
+
 
 Окно пустой корзины и с товаром
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/38077c99-4767-47a2-834c-08d2755d07ea" />
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/c4160de4-c8e6-4c0e-877b-639924c953a5" />
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/3c12d18c-ed85-409d-b466-b17d9fd92298" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/38077c99-4767-47a2-834c-08d2755d07ea" />
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/c4160de4-c8e6-4c0e-877b-639924c953a5" />
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/3c12d18c-ed85-409d-b466-b17d9fd92298" />
+
 
 Окно оформления покупки
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/4d9c615b-bce9-482b-aa72-923edf72f9c9" />
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/1499e973-7202-4644-a866-eb1aad9e4f38" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/4d9c615b-bce9-482b-aa72-923edf72f9c9" />
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/1499e973-7202-4644-a866-eb1aad9e4f38" />
+
 
 Окно скидок и промокодов
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/5b1c00b3-f613-4dbb-a69a-35befd9eae25" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/5b1c00b3-f613-4dbb-a69a-35befd9eae25" />
+
 
 Карточки товара
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/bba92dc3-c0cc-498f-b2e6-61b60a0ec051" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/bba92dc3-c0cc-498f-b2e6-61b60a0ec051" />
+
 
 Окно профиля пользователя
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/e3f80c93-a316-4f67-b931-0dd356c1c8ad" />
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/aa04b733-d361-49e8-9284-5c061a47e60d" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/e3f80c93-a316-4f67-b931-0dd356c1c8ad" />
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/aa04b733-d361-49e8-9284-5c061a47e60d" />
+
 
 Окно списка заказов
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/c541fbe0-4b15-4bc3-bcb7-993bfd33c909" />
+
+<img width="320" height="640" alt="image" src="https://github.com/user-attachments/assets/c541fbe0-4b15-4bc3-bcb7-993bfd33c909" />
 
