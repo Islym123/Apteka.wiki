@@ -312,3 +312,8 @@
 ## Диаграммы вариантов использования
 
 <img width="1065" height="902" alt="ДВИ диплом drawio" src="https://github.com/user-attachments/assets/ec589989-c985-48b4-9c65-2766f2ae71c1" />
+
+## Диаграмма классов
+
+<img width="601" height="446" alt="ДВИ диплом drawio (1)" src="https://github.com/user-attachments/assets/d4ed287d-d193-49f8-a990-15193ff4068d" />
+
