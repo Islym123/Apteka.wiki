@@ -317,3 +317,6 @@
 
 <img width="601" height="446" alt="ДВИ диплом drawio (1)" src="https://github.com/user-attachments/assets/d4ed287d-d193-49f8-a990-15193ff4068d" />
 
+## Диаграмма компонентов
+
+<img width="602" height="922" alt="ДВИ диплом drawio (2)" src="https://github.com/user-attachments/assets/b46f0b16-863a-4eb0-8683-365fcfbf2756" />
