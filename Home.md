@@ -305,3 +305,10 @@
 3.10.1. Стандарты мобильной разработки Android (Kotlin, Android SDK, Jetpack Compose, Material Design)
 
 3.10.2. Стандарты хранения и передачи данных (SQLite через Room, HTTPS при взаимодействии с внешними сервисами)
+
+***
+
+# Диаграммы
+## Диаграммы вариантов использования
+
+<img width="1065" height="902" alt="ДВИ диплом drawio" src="https://github.com/user-attachments/assets/ec589989-c985-48b4-9c65-2766f2ae71c1" />
