@@ -320,3 +320,8 @@
 ## Диаграмма компонентов
 
 <img width="602" height="922" alt="ДВИ диплом drawio (2)" src="https://github.com/user-attachments/assets/b46f0b16-863a-4eb0-8683-365fcfbf2756" />
+
+## Диаграмма последовательности
+
+<img width="807" height="762" alt="ДВИ диплом drawio (3)" src="https://github.com/user-attachments/assets/27dc273e-db7d-4edb-a962-9f2eb0dc910f" />
+
