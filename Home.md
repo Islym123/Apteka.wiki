@@ -325,3 +325,6 @@
 
 <img width="807" height="762" alt="ДВИ диплом drawio (3)" src="https://github.com/user-attachments/assets/27dc273e-db7d-4edb-a962-9f2eb0dc910f" />
 
+# Тестирование
+
+## Модульное тестирование
